@@ -91,3 +91,10 @@ h3{margin-top:42px}
 .row{font-size:14px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+#reviews{display:grid;grid-template-columns:48% 52%;align-items:center;padding:5vw 7%;background:var(--wine);color:var(--paper)}
+.review-links a{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:16px 0;border-bottom:1px solid #fffcf755}
+.review-links span{font-size:20px;transition:transform .2s}
+.review-links a:hover span{transform:translate(3px,-3px)}
+@media(min-width:781px) and (max-width:1000px){nav{gap:1.5vw}header{padding:0 3%}.call{padding:12px}}
+@media(max-width:780px){#reviews{grid-template-columns:1fr;gap:20px;padding:48px 7%}}
